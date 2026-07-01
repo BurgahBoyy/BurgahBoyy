@@ -1,16 +1,19 @@
-## Hi there 👋
+### Robert Vasquez
 
-<!--
-**BurgahBoyy/BurgahBoyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Non-technical founder. I build the system that builds.
 
-Here are some ideas to get you started:
+Using a repeatable method I developed (**Cascade**), I ship real, tested software without an engineering team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 [vfe-engine](https://github.com/BurgahBoyy/vfe-engine) — a receivables-underwriting decision engine with a tamper-evident, hash-chained audit spine.
+
+- 34 tests green.
+
+- Backtested on a real ~$3B factoring book: caught 72.7% of write-off losses while declining only 0.56% of good business.
+
+- Built the MVP in ~40 minutes. A sister platform followed in 3 days on the same stack.
+
+🏗️ Currently building [VFE](https://vfe.capital) — network-informed underwriting for invoice factoring.
+
+---
+
+Non-technical by background — the code is real. Click *[vfe-engine](https://github.com/BurgahBoyy/vfe-engine)**, read the README, run the 34 tests yourself.*
