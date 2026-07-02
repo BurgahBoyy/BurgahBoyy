@@ -1,6 +1,6 @@
 ### Robert Vasquez
 
-Non-technical founder. I build the system that builds.
+I build the system that builds.
 
 Using a repeatable method I developed (**Cascade**), I ship real, tested software without an engineering team.
 
